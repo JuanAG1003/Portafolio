@@ -151,49 +151,72 @@ h1 {
     width: 700px;
 }
 
+.profile__links {
+    display: grid;
+    place-content: center;
+    gap: 50px;
+    grid-template-columns: repeat(1, 50px 50px);
+    margin-top: 50px;
+}
+
+.profile__link:hover {
+    opacity: .7;
+}
+
+.profile__link img {
+    width: 100%;
+
+}
+
+.profile__skills-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100dvh;
+    background-image: linear-gradient(#0009, #0009), url("media/fondoSkills.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
 .profile__skills-container h2 {
     color: #26a;
+    font-size: 3rem;
 }
 
-.profile__skill {
-    list-style: none;
+.profile__skills {
     display: flex;
-    margin: 10px;
-    margin-left: 0;
+    gap: 20px;
+    min-height: 80dvh;
+    max-width: 1300px;
+}
+
+.skill-container {
+    display: flex;
+    flex-direction: column;
     align-items: center;
-    /* max-width: 600px; */
 }
 
-.load-bar {
-    border: 2px solid #48e;
-    border-radius: 8px;
-    padding: 2px;
-    font-size: 12px;
-    width: 80%;
-    margin-left: 0;
+.skill {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100px;
+    height: 100px;
+    background-color: #7779;
+    border-radius: 26px;
 }
 
-.profile__skill-name {
-    color: #48e;
+.skill-container h3 {
+    color: #fff;
 }
 
-.load-bar__bar {
-    background-color: #48e;
-    border-radius: 6px;
-    padding: 4px 6px;
-}
-
-.bar--60 {
+.skill img {
     width: 60%;
+    height: 60%;
 }
 
-.bar--80 {
-    width: 80%;
-}
 
-.bar--90 {
-    width: 90%;
-}
 
 /*?-----------------Profile Queries-------------------------*/
 
